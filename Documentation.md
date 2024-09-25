@@ -23,9 +23,10 @@
 ## Installation
 
 1. Ensure you have _**Fabric Loader**_ installed for Minecraft _**1.20.x**_.
-2. Download the **EntityLOD Optimizer** .jar file.
-3. Place the .jar file in your server's `mods` folder.
-4. Restart your Minecraft server.
+2. Ensure you have _**Fabric API**_ installed for Minecraft _**1.20.x**_
+3. Download the **EntityLOD Optimizer** .jar file.
+4. Place the .jar file in your server's `mods` folder.
+5. Restart your Minecraft server.
 
 ## Configuration
 
