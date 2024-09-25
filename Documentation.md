@@ -29,11 +29,11 @@
 
 ## Configuration
 
-Currently, EntityLODMod does not have a configuration file. All optimizations are handled automatically.
+Currently, **EntityLOD Optimizer** does not have a configuration file. All optimizations are handled automatically.
 
 ## Compatibility
 
-EntityLODMod is designed to be compatible with most other Fabric mods. However, as with any mod, conflicts may occur. Please report any incompatibilities on my [issue tracker](https://github.com/Kubik-Modder/EntityLOD-Optimizer-fabric/issues).
+**EntityLOD Optimizer** is designed to be compatible with most other Fabric mods. However, as with any mod, conflicts may occur. Please report any incompatibilities on my [issue tracker](https://github.com/Kubik-Modder/EntityLOD-Optimizer-fabric/issues).
 
 ## Warning
 
