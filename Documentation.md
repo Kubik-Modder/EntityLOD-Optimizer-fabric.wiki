@@ -45,4 +45,4 @@ For support, bug reports, or feature requests, please use my [GitHub issue track
 
 ## License
 
-**EntityLOD Optimizer** is released under the _**GNU General Public License v3**_ License. See the LICENSE file for more details.
+**EntityLOD Optimizer** is released under the _**GNU General Public License v3**_ License. See the [LICENSE](https://github.com/Kubik-Modder/EntityLOD-Optimizer-fabric/blob/master/LICENSE) file for more details.
